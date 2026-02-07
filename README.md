@@ -1,0 +1,2 @@
+# ashuu
+simple code
